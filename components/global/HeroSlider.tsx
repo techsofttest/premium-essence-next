@@ -121,20 +121,20 @@ export default function HeroSlider({ initialBanners }: HeroSliderProps) {
                 </div>
             ))}
 
-            {/* Dark Cinematic Scrim for Text Readability */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#140F11]/85 via-[#140F11]/45 to-[#140F11]/50 z-10 pointer-events-none" />
+            {/* Dark Cinematic Scrim for Left-Side Text Readability while Keeping Banner Visible */}
+            <div className="absolute inset-0 bg-gradient-to-r from-[#140F11]/85 via-[#140F11]/45 to-transparent z-10 pointer-events-none" />
 
             {/* Luxury Typography Overlay */}
-            <div className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-4 sm:px-8 py-10">
+            <div className="absolute inset-0 z-20 flex flex-col items-start justify-center text-left pl-12 sm:pl-20 md:pl-28 lg:pl-36 xl:pl-44 pr-6 py-10">
                 {/* Main Headline */}
-                <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl text-[#F7F3F4] font-light tracking-tight max-w-4xl leading-[1.1] drop-shadow-2xl transition-all duration-700">
+                <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-6xl text-[#F7F3F4] font-light tracking-tight max-w-xl lg:max-w-2xl leading-[1.1] drop-shadow-2xl transition-all duration-700">
                     {slides[currentSlide]?.name || (
                         <>Discover the <span className="italic font-normal text-[#E9D7C3]">Essence of Luxury</span></>
                     )}
                 </h1>
 
                 {/* Subline */}
-                <p className="text-xs sm:text-sm md:text-base lg:text-lg text-[#F7F3F4]/90 max-w-2xl font-light tracking-wide leading-relaxed drop-shadow-md mt-3 sm:mt-4 mb-6 sm:mb-8 px-2 transition-all duration-700">
+                <p className="text-xs sm:text-sm md:text-base lg:text-lg text-[#F7F3F4]/90 max-w-md sm:max-w-lg font-light tracking-wide leading-relaxed drop-shadow-md mt-3 sm:mt-4 mb-6 sm:mb-8 transition-all duration-700">
                     {slides[currentSlide]?.description || "Premium Essence Perfumes – Authentic, long-lasting fragrances for men and women"}
                 </p>
 
